@@ -60,6 +60,7 @@ h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.03em;mar
 .page-head{padding-block:3rem 1rem}
 .page-head p{color:var(--muted);max-width:42rem}
 .contact-grid{display:grid;gap:1rem;padding-block:1.5rem 3rem}
+.card h2{font-size:1.3rem;margin:.2rem 0 .55rem;letter-spacing:-.01em}
 .contact-card p{margin:.3rem 0}
 form{display:grid;gap:1rem}
 label{font-weight:650;display:grid;gap:.35rem}
